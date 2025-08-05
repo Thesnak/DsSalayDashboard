@@ -23,7 +23,7 @@ st.markdown("""
 # Load dataset
 @st.cache_data
 def load_data():
-    df = pd.read_csv("dsSalary\data\salaries.csv")
+    df = pd.read_csv(r"data/salaries.csv")
     return df
 
 df = load_data()
